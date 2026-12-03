@@ -1254,7 +1254,7 @@
   },
   "アーツチェイン成立時発動効果〔キャスター〕": {
     "JP": null,
-    "CN": "Arts Chain成立时发动效果〔Caster〕",
+    "CN": "Arts连携成立时发动效果〔Caster〕",
     "TW": null,
     "NA": null,
     "KR": null
@@ -2115,7 +2115,7 @@
   },
   "クイックチェイン成立時発動効果〔キャスター〕": {
     "JP": null,
-    "CN": "Quick Chain成立时发动效果〔Caster〕",
+    "CN": "Quick连携成立时发动效果〔Caster〕",
     "TW": null,
     "NA": null,
     "KR": null
@@ -4215,7 +4215,7 @@
   },
   "バスターチェイン成立時発動効果〔キャスター〕": {
     "JP": null,
-    "CN": "Buster Chain成立时发动效果〔Caster〕",
+    "CN": "Buster连携成立时发动效果〔Caster〕",
     "TW": null,
     "NA": null,
     "KR": null
@@ -5048,7 +5048,7 @@
   },
   "マイティチェイン成立時発動効果〔キャスター〕": {
     "JP": null,
-    "CN": "Mighty Chain成立时发动效果〔Caster〕",
+    "CN": "精湛连携成立时发动效果〔Caster〕",
     "TW": null,
     "NA": null,
     "KR": null
@@ -11733,7 +11733,7 @@
   },
   "指先の言葉（術）": {
     "JP": null,
-    "CN": "指尖之言（术）",
+    "CN": "指尖的话语（术）",
     "TW": null,
     "NA": null,
     "KR": null
@@ -17172,7 +17172,7 @@
   },
   "虚数の鞄 A": {
     "JP": null,
-    "CN": "虚数包裹 A",
+    "CN": "虚数之包 A",
     "TW": null,
     "NA": null,
     "KR": null
