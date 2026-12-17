@@ -1466,5 +1466,19 @@
   "簡易霊衣：笠・オフ・Re/Q": {
     "JP": null,
     "CN": "简易灵衣：笠·除·Re/Q"
+  },
+  "マスクオフ": {
+    "JP": null,
+    "CN": "摘下面具",
+    "TW": null,
+    "NA": null,
+    "KR": null
+  },
+  "簡易霊衣：マスクオフ": {
+    "JP": null,
+    "CN": "简易灵衣：摘下面具",
+    "TW": null,
+    "NA": null,
+    "KR": null
   }
 }
