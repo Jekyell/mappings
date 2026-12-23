@@ -1480,5 +1480,19 @@
     "TW": null,
     "NA": null,
     "KR": null
+  },
+  "ローブ・オフ": {
+    "CN": "脱下长袍",
+    "JP": null,
+    "KR": null,
+    "NA": null,
+    "TW": null
+  },
+  "簡易霊衣：ローブ・オフ": {
+    "CN": "简易灵衣：脱下长袍",
+    "JP": null,
+    "KR": null,
+    "NA": null,
+    "TW": null
   }
 }
