@@ -22068,7 +22068,7 @@
     "JP": null,
     "KR": "노부☆원 유원지",
     "NA": "Nobbu☆Land",
-    "TW": null
+    "TW": "NOBU☆園遊樂園"
   },
   "ハイキングフォレスト": {
     "CN": "远足森林",
@@ -22292,14 +22292,14 @@
     "JP": null,
     "KR": "버서커 체험 퀘스트[Ⅰ]",
     "NA": null,
-    "TW": null
+    "TW": "Berserker測試任務〔Ⅰ〕"
   },
   "バーサーカーお試しクエスト〔Ⅱ〕": {
     "CN": "Berserker测试关卡〔Ⅱ〕",
     "JP": null,
     "KR": "버서커 체험 퀘스트[Ⅱ]",
     "NA": null,
-    "TW": null
+    "TW": "Berserker測試任務〔Ⅱ〕"
   },
   "バードウォッチング": {
     "CN": "鸟类观赏",
@@ -23058,7 +23058,7 @@
     "JP": null,
     "KR": "포리너 체험 퀘스트",
     "NA": null,
-    "TW": null
+    "TW": "Foreigner測試任務"
   },
   "フランケンシュタイン撃退戦 幼竜級": {
     "CN": "弗兰肯斯坦击退战 幼龙级",
@@ -53370,21 +53370,21 @@
     "JP": null,
     "KR": "탐문 조사 라이트판《상급》",
     "NA": "Canvassing Lite - Expert",
-    "TW": null
+    "TW": "打聽調查 輕量版 上級"
   },
   "聞き込み調査 ライト版 中級": {
     "CN": "打听调查 轻量版 中级",
     "JP": null,
     "KR": "탐문 조사 라이트판《중급》",
     "NA": "Canvassing Lite - Intermediate",
-    "TW": null
+    "TW": "打聽調查 輕量版 中級"
   },
   "聞き込み調査 ライト版 初級": {
     "CN": "打听调查 轻量版 初级",
     "JP": null,
     "KR": "탐문 조사 라이트판《초급》",
     "NA": "Canvassing Lite - Novice",
-    "TW": null
+    "TW": "打聽調查 輕量版 初級"
   },
   "聞き込み調査 上級": {
     "CN": "打听调查 上级",
