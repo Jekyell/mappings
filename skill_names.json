@@ -2055,7 +2055,7 @@
     "CN": "齿轮单元的掉落获得数提升",
     "TW": "齒輪單元的掉落獲得數提升",
     "NA": "Increase amount of Gear Unit per drop",
-    "KR": null
+    "KR": "기어 유닛 획득 개수 UP"
   },
   "ギャラクシードッグのドロップ獲得数アップ": {
     "JP": null,
@@ -3915,23 +3915,23 @@
   "ドラゴンリペアラー A": {
     "JP": null,
     "CN": "龙修理者 A",
-    "TW": "龍之修復者 A",
+    "TW": "龍修理者 A",
     "NA": null,
-    "KR": null
+    "KR": "드래곤 리페어러 A"
   },
   "ドラゴンリペアラー B": {
     "JP": null,
     "CN": "龙修理者 B",
-    "TW": "龍之修復者 B",
+    "TW": "龍修理者 B",
     "NA": null,
-    "KR": null
+    "KR": "드래곤 리페어러 B"
   },
   "ドラゴンリペアラー EX": {
     "JP": null,
     "CN": "龙修理者 EX",
     "TW": "龍之修復者 EX",
     "NA": null,
-    "KR": null
+    "KR": "드래곤 리페어러 EX"
   },
   "ドリルグミのドロップ獲得数アップ": {
     "JP": null,
@@ -4253,7 +4253,7 @@
     "CN": "电池单元的掉落获得数提升",
     "TW": "電池單元的掉落獲得數提升",
     "NA": "Increase amount of Battery Unit per drop",
-    "KR": null
+    "KR": "배터리 유닛 획득 개수 UP"
   },
   "バッドコースターのドロップ獲得数アップ": {
     "JP": null,
@@ -5478,7 +5478,7 @@
     "CN": "马达单元的掉落获得数提升",
     "TW": "馬達單元的掉落獲得數提升",
     "NA": "Increase amount of Motor Unit per drop",
-    "KR": null
+    "KR": "모터 유닛 획득 개수 UP"
   },
   "ヤコブの手足 B": {
     "JP": null,
@@ -12597,7 +12597,7 @@
     "CN": "材料收集点数获得量提升",
     "TW": "材料收集點數獲得量提升",
     "NA": "Increase amount of Material Collection Point",
-    "KR": null
+    "KR": "재료 수집 포인트 획득량 UP"
   },
   "材木のドロップ獲得数アップ": {
     "JP": null,
@@ -13878,7 +13878,7 @@
     "CN": "无常果实 A",
     "TW": "無常之果實 A",
     "NA": "The Ephemeral Fruit A",
-    "KR": null
+    "KR": "무상의 과실 A"
   },
   "無敵の剣 A": {
     "JP": null,
@@ -15411,7 +15411,7 @@
     "CN": "祈祷哉 EX",
     "TW": "願其成哉 EX",
     "NA": "Let This Become a Prayer EX",
-    "KR": null
+    "KR": "기도로다 EX"
   },
   "祝福された後継 EX": {
     "JP": null,
@@ -15908,14 +15908,14 @@
     "CN": "龙炉点火：太祖龙 A",
     "TW": "龍爐點火：太祖龍 A",
     "NA": "Dragonforge Ignition: Progenitor Dragon A",
-    "KR": null
+    "KR": "용로점화 : 태조룡 A"
   },
   "竜牢具現：灰燼灼鎧 C": {
     "JP": null,
     "CN": "龙牢具现：灰烬灼铠 C",
     "TW": "龍牢具現：灰燼灼鎧 C",
     "NA": "Blaze of Etna C",
-    "KR": null
+    "KR": "용뢰구현 : 회신작개 C"
   },
   "竜種 A": {
     "JP": null,
@@ -15957,7 +15957,7 @@
     "CN": "龙路展开：堤丰 A",
     "TW": "龍路展開：堤豐 A",
     "NA": "Dragon's Path Deployment: Typhon A",
-    "KR": null
+    "KR": "용로전개 : 티폰 A"
   },
   "童子切安綱 A": {
     "JP": null,
@@ -16426,7 +16426,7 @@
     "CN": "罪哉、过哉、恶哉 EX",
     "TW": "罪哉。咎哉。惡哉 EX",
     "NA": "Is it a Sin. Is it an Offense. Is it Evil EX",
-    "KR": null
+    "KR": "죄로다. 과오로다. 악이로다 EX"
   },
   "美しい手のガレス B": {
     "JP": null,
@@ -20542,7 +20542,7 @@
     "CN": "黑翼 A",
     "TW": "黑翼 A",
     "NA": "Black Wings A",
-    "KR": null
+    "KR": "흑익 A"
   },
   "龍神の加護 C": {
     "JP": null,

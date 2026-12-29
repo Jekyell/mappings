@@ -268,9 +268,9 @@
   "1月交換券(2025)": {
     "JP": null,
     "CN": "1月兑换券(2026)",
-    "TW": "1月兌換券(2026)",
-    "NA": "Exchange Ticket (JAN 2025)",
-    "KR": null
+    "TW": "10月兌換券(2026)",
+    "NA": "Exchange Ticket (JAN 2027)",
+    "KR": "1월 교환권(2027)"
   },
   "1月交換券(2026)": {
     "JP": null,
@@ -1971,7 +1971,7 @@
     "CN": "齿轮单元",
     "TW": "齒輪單元",
     "NA": "Gear Unit",
-    "KR": null
+    "KR": "기어 유닛"
   },
   "ギャラクシードッグ": {
     "JP": null,
@@ -2781,9 +2781,9 @@
   "スーパーボルト": {
     "JP": null,
     "CN": "超级螺栓",
-    "TW": "超級閃電",
+    "TW": "超級螺栓",
     "NA": "Super Bolt",
-    "KR": null
+    "KR": "슈퍼 볼트"
   },
   "スーパーロックオンチョコ〔ストロベリー〕": {
     "JP": null,
@@ -3147,7 +3147,7 @@
     "CN": "电池单元",
     "TW": "電池單元",
     "NA": "Battery Unit",
-    "KR": null
+    "KR": "배터리 유닛"
   },
   "バッドコースター": {
     "JP": null,
@@ -3194,9 +3194,9 @@
   "バーサーカー育成交換券": {
     "JP": null,
     "CN": "Berserker养成兑换券",
-    "TW": "Berserker育成交換券",
+    "TW": "Berserker養成兌換券",
     "NA": "Berserker Training Exchange Ticket",
-    "KR": null
+    "KR": "버서커 육성 교환권"
   },
   "パオペエ先生の手配書": {
     "JP": null,
@@ -3672,7 +3672,7 @@
     "CN": "马达单元",
     "TW": "馬達單元",
     "NA": "Motor Unit",
-    "KR": null
+    "KR": "모터 유닛"
   },
   "ユニバーサルキューブ": {
     "JP": null,
@@ -5184,7 +5184,7 @@
     "CN": "材料收集点数",
     "TW": "材料收集點數",
     "NA": "Material Collection Point",
-    "KR": null
+    "KR": "재료 수집 포인트"
   },
   "来園者数ポイント": {
     "JP": null,
