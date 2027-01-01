@@ -7031,14 +7031,14 @@
     "JP": null,
     "CN": "关卡通关时获得的量子增加2026",
     "TW": "任務通關時獲得的QP增加2026",
-    "NA": null,
+    "NA": "Increase the amount of QP earned by 2027 when completing quests",
     "KR": "퀘스트 클리어로 얻는 QP를 2026 증가"
   },
   "クエストクリアで得られるQPを2025増やす ＋ 自身のスター集中度を2.5%アップ[最大解放]": {
     "JP": null,
     "CN": "关卡通关时获得的量子增加2026＋自身的暴击星集中度提升2.5%[最大解放]",
     "TW": "任務通關時獲得的QP增加2026＋自身的爆擊星集中提升2.5%[最大解放]",
-    "NA": null,
+    "NA": "Increase the amount of QP earned by 2027 when completing quests + Increase C. Star Gather Rate by 2.7% for yourself [MAX]",
     "KR": "퀘스트 클리어로 얻는 QP를 2026 증가 + 자신의 스타 집중도를 2.6% UP[최대해방]"
   },
   "クエストクリアで得られるQPを2026増やす": {
@@ -12911,7 +12911,7 @@
     "JP": null,
     "CN": "己方全体的生命值回复[{0}]＆NP增加",
     "TW": "我方全體的HP恢復[{0}]＆NP增加",
-    "NA": null,
+    "NA": "Restore HP [{0}] & increase NP Gauge for all allies",
     "KR": "아군 전체의 HP 회복[{0}]&NP 증가"
   },
   "味方全体のHPを回復[{0}]＆NPを少し増やす＆宝具威力をアップ[{0}](1ターン)": {
@@ -13093,7 +13093,7 @@
     "JP": null,
     "CN": "己方全体的Quick指令卡性能提升[{0}](1回合)＆Arts指令卡性能提升[{0}](1回合)",
     "TW": "我方全體的Quick指令卡性能提升[{0}](1回合)＆Arts指令卡性能提升[{0}](1回合)",
-    "NA": null,
+    "NA": "Increase Quick Card effectiveness [{0}] (1 turn) & Arts Card effectiveness [{0}] (1 turn) for all allies",
     "KR": "아군 전체의 퀵 카드 성능 UP[{0}](1턴)&아츠 카드 성능 UP[{0}](1턴)"
   },
   "味方全体のQuickカード性能をアップ[{0}](1ターン)＆Artsカード性能をアップ[{0}](1ターン)＆Busterカード性能をアップ[{0}](1ターン)": {
@@ -14325,7 +14325,7 @@
     "JP": null,
     "CN": "付与己方单体回避状态(1次·3回合)＋获得暴击星[{0}]",
     "TW": "賦予我方單體迴避狀態(1次．3回合)＋獲得爆擊星[{0}]",
-    "NA": null,
+    "NA": "Apply Evade (1 time, 3 turns) for a single ally + Gain C. Stars [{0}]",
     "KR": "아군 한 명에게 회피 상태 부여(1회・3턴) + 스타 획득[{0}]"
   },
   "味方単体に回避状態を付与(1回・3ターン)＆HPを回復[{0}]": {
