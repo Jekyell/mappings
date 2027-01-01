@@ -2728,5 +2728,40 @@
     "KR": "산타",
     "NA": "Santa",
     "TW": "聖誕"
+  },
+  "10059": {
+    "CN": "〔空底宇宙〕已释放",
+    "JP": "〔底の開いた宇宙〕発動済み",
+    "KR": null,
+    "NA": "[Open Bottom Universe] Activated",
+    "TW": "〔空底宇宙〕已釋放"
+  },
+  "10060": {
+    "CN": "〔空底宇宙〕状态标记",
+    "JP": "〔底の開いた宇宙〕状態タグ",
+    "KR": null,
+    "NA": "[Open Bottom Universe] State Tag",
+    "TW": "〔空底宇宙〕狀態標記"
+  },
+  "10061": {
+    "CN": "buff暗黑诈称",
+    "JP": "buff暗黒詐称",
+    "KR": null,
+    "NA": "buff Darkness Impersonation",
+    "TW": "buff暗黑詐稱"
+  },
+  "10067": {
+    "CN": "buff无法获得NP",
+    "JP": "buffNP獲得無効",
+    "KR": null,
+    "NA": "buff Unable to Gain NP",
+    "TW": "buff無法獲得NP"
+  },
+  "10068": {
+    "CN": "职阶星图:NP增加→宝具威力提升",
+    "JP": "クラスボード:NP増加→宝具威力アップ",
+    "KR": null,
+    "NA": "Class Score: NP Charge → NP Strength Up",
+    "TW": "職階星圖:NP增加→寶具威力提升"
   }
 }
